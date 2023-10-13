@@ -5,4 +5,4 @@ Welcome to the capstone-chill wiki!
 * Get another repo set up for each language
 * Flask or Django??
 * How to expand on our idea
-* "faking" emailing until we can implement it correctly
+* "faking" text through emailing until we can implement it correctly
