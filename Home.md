@@ -4,9 +4,9 @@
 
 - [A little about our team](#a-little-about-our-team)
   - [Team Members](#team-members)
-    - [Grant](https://www.github.com/hrantgartley)
-    - [Curtis](https://www.github.com/CDman814)
-    - [Junnosuke](https://github.com/junnoiri)
+    - [Grant](#Grant)
+    - [Curtis](#Curtis)
+    - [Junnosuke](#Junnosuke)
 
 <!--toc:end-->
 
