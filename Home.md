@@ -1,8 +1,18 @@
+<!--toc:start-->
+
+- [A little about our team](#a-little-about-our-team)
+<!--toc:end-->
+
 Welcome to the capstone-chill wiki!
 
-## Standup 1
-* Get started with learning python/node integration
-* Get another repo set up for each language
-* Flask or Django??
-* How to expand on our idea
-* "faking" text through emailing until we can implement it correctly
+# A little about our team
+
+## Team Members
+
+### [Grant](www.github.com/hrantgartley)
+
+- To fill in later...
+
+### [Curtis](www.github.com/CDman814)
+
+### [Junnosuke](github.com/junnoiri)
