@@ -1,9 +1,13 @@
 <!--toc:start-->
 
-- [A little about our team](#a-little-about-our-team)
-<!--toc:end-->
+# Welcome to our wiki
 
-Welcome to the capstone-chill wiki!
+- [A little about our team](#a-little-about-our-team)
+  - [Team Members](#team-members)
+    - [[Grant](www.github.com/hrantgartley)](#grantwwwgithubcomhrantgartley)
+    - [[Curtis](www.github.com/CDman814)](#curtiswwwgithubcomcdman814)
+    - [[Junnosuke](github.com/junnoiri)](#junnosukegithubcomjunnoiri)
+<!--toc:end-->
 
 # A little about our team
 
