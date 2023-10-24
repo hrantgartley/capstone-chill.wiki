@@ -21,3 +21,4 @@
 ### Curtis
 
 ### Junnosuke
+CIS student at UNA [Junnosuke Noiri](https://github.com/junnoiri) graduating 2023
