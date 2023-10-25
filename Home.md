@@ -16,9 +16,9 @@
 
 ### Grant
 
-- To fill in later...
+- IT Senior graduating Fall '24
 
 ### Curtis
 
 ### Junnosuke
-CIS student at UNA [Junnosuke Noiri](https://github.com/junnoiri) graduating 2023
+- CIS student at UNA [Junnosuke Noiri](https://github.com/junnoiri) graduating 2023
